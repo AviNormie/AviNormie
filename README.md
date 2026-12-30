@@ -1,66 +1,23 @@
-# Hi, I'm Avi 👋
+<a href="https://avicodes.tech/"><img src="./hero.svg" width="100%" alt="Avi Srivastava, full-stack engineer. I build trading systems, AI training environments, SaaS products and mobile apps."></a>
 
-**Full-stack engineer, strongest on the backend.** I build complete products, from the database and APIs to the app people use, and I get them live. 10+ shipped so far, used by thousands of people.
+<p align="center">
+<a href="https://avicodes.tech/"><b>Portfolio</b></a> · <a href="https://avicodes.tech/blogs"><b>Case studies</b></a> · <a href="https://linkedin.com/in/avi-srivastava26"><b>LinkedIn</b></a> · <a href="mailto:srivastavaavi26@gmail.com"><b>Email</b></a>
+</p>
 
-[Portfolio](https://avicodes.tech/) · [Case studies](https://avicodes.tech/blogs) · [LinkedIn](https://linkedin.com/in/avi-srivastava26) · [Email](mailto:srivastavaavi26@gmail.com)
+I'm a full-stack engineer who is strongest on the backend. Right now I'm a Member of Technical Staff at **Arcfront**, building realistic offline copies of web apps that AI models train on. I've shipped 10+ live apps used by thousands of people, and I'm studying B.Tech CSE at Bennett University.
 
-- 🔭 **Now:** Member of Technical Staff at Arcfront, building realistic offline copies of web apps for training AI models
-- 🚀 **Building:** [Cyted](https://cyted-neon.vercel.app/), which shows businesses how they appear in AI answers
-- 🌱 **Going deeper on:** distributed systems with Go, Kafka and Redis
-- 🎓 **Studying:** B.Tech CSE at Bennett University
+## Things I've built
 
-## Featured work
+<p align="center">
+<a href="https://avicodes.tech/blogs/stockflow-trading-platform"><img src="./stockflow.svg" width="49%" alt="StockFlow: live market data, streamed in real time"></a>
+<a href="https://avicodes.tech/blogs/cyted-ai-visibility"><img src="./cyted.svg" width="49%" alt="Cyted: see how your brand ranks in AI answers"></a>
+<a href="https://avicodes.tech/blogs/workpunkt-saas"><img src="./workpunkt.svg" width="49%" alt="Workpunkt: university admissions in one place"></a>
+<a href="https://avicodes.tech/blogs/influmojo-marketplace"><img src="./influmojo.svg" width="49%" alt="Influmojo: where brands and creators work together"></a>
+</p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### StockFlow
-
-Collects stock market data and streams it to users in real time.
-
-`Go` `Kafka` `Redis` `PostgreSQL` `Kubernetes`
-
-[Live](https://stock-flow-liard.vercel.app/) · [API docs](https://stock-flow-liard.vercel.app/api/docs) · [Case study](https://avicodes.tech/blogs/stockflow-trading-platform)
-
-</td>
-<td width="50%" valign="top">
-
-### Cyted
-
-Tracks how a brand shows up when people ask AI assistants for recommendations, and how it compares with competitors.
-
-`Next.js` `Node.js` `Redis` `BullMQ` `LLM APIs`
-
-[Live](https://cyted-neon.vercel.app/) · [Case study](https://avicodes.tech/blogs/cyted-ai-visibility)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Workpunkt
-
-University admissions platform for students, agents and counsellors. I led the project, and the client uses it every day.
-
-`Next.js` `React Native` `PostgreSQL` `Docker`
-
-[Website](https://www.workpunkt.com/) · [Android app](https://play.google.com/store/apps/details?id=com.workpunkt.app) · [Case study](https://avicodes.tech/blogs/workpunkt-saas)
-
-</td>
-<td width="50%" valign="top">
-
-### Influmojo
-
-Marketplace connecting brands and creators, with chat, campaigns and secure payments.
-
-`NestJS` `Next.js` `React Native` `Socket.IO`
-
-[Live](https://influmojo.com/landing) · [Case study](https://avicodes.tech/blogs/influmojo-marketplace)
-
-</td>
-</tr>
-</table>
+<p align="center">
+Cards open the case study. Try them live: <a href="https://stock-flow-liard.vercel.app/">StockFlow</a> (<a href="https://stock-flow-liard.vercel.app/api/docs">API docs</a>) · <a href="https://cyted-neon.vercel.app/">Cyted</a> · <a href="https://www.workpunkt.com/">Workpunkt</a> (<a href="https://play.google.com/store/apps/details?id=com.workpunkt.app">Android</a>) · <a href="https://influmojo.com/landing">Influmojo</a>
+</p>
 
 <details>
 <summary><b>More projects</b></summary>
@@ -74,7 +31,8 @@ Marketplace connecting brands and creators, with chat, campaigns and secure paym
 
 </details>
 
-## Experience
+<details>
+<summary><b>Where I've worked</b></summary>
 
 - **Arcfront**, Member of Technical Staff: offline copies of real web apps for training AI models, and quality checks before they ship
 - **AvyuktaVerseAi**, AI Workflow Developer: Copilot Studio agents, Azure Databricks pipelines, Power BI reports
@@ -82,16 +40,10 @@ Marketplace connecting brands and creators, with chat, campaigns and secure paym
 - **Kaana AI Technologies**, Full Stack Developer: web and mobile marketplace matching brands with influencers
 - **Sapphire Broking**, Full Stack Developer: Go services connected to NSE and BSE, and trading dashboards
 
-## Tech I use
+</details>
 
-| | |
-|---|---|
-| **Languages** | Go, TypeScript, JavaScript, Python, C++ |
-| **Backend** | Node.js, NestJS, Gin, Kafka, Redis, PostgreSQL, MongoDB, Prisma |
-| **Frontend and mobile** | Next.js, React, React Native, Tailwind CSS, Three.js |
-| **AI and data** | LangChain, RAG, AI agents, RL environments, Databricks, PySpark |
-| **DevOps** | Docker, Kubernetes, GitHub Actions, Prometheus, Grafana, OpenTelemetry |
+## What I build with
 
----
+<img src="./stack.svg" width="100%" alt="Go, TypeScript, Python, Node.js, NestJS, Kafka, Redis, PostgreSQL, Prisma, Next.js, React Native, LangChain, Databricks, Docker, Kubernetes, Grafana">
 
-**Have a product to build, or one that needs work?** I'm open to new projects: [srivastavaavi26@gmail.com](mailto:srivastavaavi26@gmail.com)
+<p align="center"><b>Have a product to build, or one that needs work?</b> <a href="mailto:srivastavaavi26@gmail.com">Let's talk</a>.</p>
